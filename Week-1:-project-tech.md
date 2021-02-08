@@ -9,7 +9,7 @@ Als concept wil ik een matching app realiseren voor gebruikers die van sushi hou
 2.	Wanneer ik een lekkere sushi heb gevonden op de app, wil ik deze kunnen opslaan als favoriet, zodat ik het op een ander moment terug kan zien.
 3.	Wanneer ik meerdere sushi’s heb gevonden op de app, wil ik die met elkaar kunnen vergelijken, zodat ik alleen de beste sushi kan kiezen die ik zeker lust!
 4.	Wanneer ik op zoek ben naar een sushi op de app, wil ik kunnen filteren op ingrediënten of op varianten van sushi, zodat ik snel de geschikte sushi kan vinden.
-5.	Wanneer ik de app gebruik, wil ik een aantal potentiële sushi kunnen zien, zodat ik nieuwe soorten sushi kan vinden/ op eten.
+5.	Wanneer ik de app gebruik, wil ik een aantal potentiële sushi kunnen zien, zodat ik nieuwe soorten sushi kan vinden.
 
 ## Requirements list:
 * Gebruikers kunnen hun ingrediënten/ sushi soort voorkeur opgeven, maar ook het wijzingen ervan.
