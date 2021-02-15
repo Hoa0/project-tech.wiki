@@ -1,5 +1,5 @@
 **Project-Tech**
-[Git & GitHub](git & github link)
+* [Git & Github](https://github.com/Hoa0/project-tech/wiki/Week-1:-project-tech)
 
 **Back-end**
 
