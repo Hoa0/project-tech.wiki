@@ -73,7 +73,8 @@ function anotherFunction() {
     // Local Scope #3
 }
 // Global Scope
-
+```
+```javascript
 //bron (W3schools, 2021)
 // code hier kan geen gebruik maken van de variabele "carName"
 
