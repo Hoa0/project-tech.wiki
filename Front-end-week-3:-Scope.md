@@ -24,7 +24,6 @@ logName(); // output 'Thuan-Hoa'
 Als een variabele in een functie zonder het trefwoord “var” gedeclareerd is, wordt het ook een global variabele (TutorialsTeacher, 2020).
 
 ```javascript
-var userName = "Bill";
 
  function createUserName() {
 //De variabele userName wordt hier zonder het trefwoord "var" gedeclareerd
