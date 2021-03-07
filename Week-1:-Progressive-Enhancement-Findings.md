@@ -16,4 +16,16 @@ is een strategie voor webdesign met de nadruk op de inhoudt waaruit de website g
 - Font style <br>
 Het kan voorkomen dat je browser door falende internetverbinding, geen font style kan downloaden. Waardoor bepaalde content misschien niet zichtbaar worden voor de gebruiker. Dit wil je natuurlijk voorkomen en zo snel mogelijk content beschikbaar stellen. Een font request zou geen single point of failure moeten zijn. Browsers gaan op verschillende manieren hiermee om. Sommige browser hebben een timeout voor @font-face. Als het font na deze timeout nog niet is geladen, wordt het fallback font (een alternatief font style, ook wanneer het lang duurt met downloaden of als het mislukt) weergegeven. Browser zonder timeout, verbergen de fallback tekst en de gebruiker ziet vervolgens niets (Sanne Veroude, 2015).
 
-- Responsive
+- Responsive <br>
+Er is slechts één website, waarvan de layout zich aanpast aan de resolutie van het beeldscherm. Hierdoor kunnen gebruikers op desktop, tablet of smartphone de website gaan bezoeken.
+
+## Bronnen
+Praveen Dubey (2018, 26 november). What is Progressive Enhancement, and why it matters. Geraadpleegd van,
+https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/ 
+
+Sanne Veroude (2015, 18 mei). Ontwikkelen met progressive enhancement. Geraadpleegd van,
+https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement
+
+Wikipedia (2021, 8 februari). Progressive Enhancement. Geraadpleegd van,
+https://en.wikipedia.org/wiki/Progressive_enhancement 
+
