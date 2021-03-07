@@ -50,3 +50,9 @@ function myFunction() {
 
 }
 ```
+## Bronnen
+Hammad Agmed (2017, 15 februari). Unerstanding Scope in Javascript. Geraadpleegd van,
+https://scotch.io/tutorials/understanding-scope-in-javascript 
+
+w3schools (2021). JavaScript Scope. Geraadpleegd van,
+https://www.w3schools.com/js/js_scope.asp 
