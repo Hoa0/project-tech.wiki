@@ -13,5 +13,7 @@ is een strategie voor webdesign met de nadruk op de inhoudt waaruit de website g
 - Component niveau: In plaats van het bouwen van complete webpagina’s ontwikkel je een systeem van componenten. Ook op dit niveau begin je met toegankelijke en semantische HTML. Daaropvolgend ga je CSS en JS enhancement toepassen, die ervoor zorgt dat features goed ondersteunt worden in de browser.(Sanne Veroude, 2015)
 
 ### PE voorbeeld:
-- Font style
+- Font style <br>
+Het kan voorkomen dat je browser door falende internetverbinding, geen font style kan downloaden. Waardoor bepaalde content misschien niet zichtbaar worden voor de gebruiker. Dit wil je natuurlijk voorkomen en zo snel mogelijk content beschikbaar stellen. Een font request zou geen single point of failure moeten zijn. Browsers gaan op verschillende manieren hiermee om. Sommige browser hebben een timeout voor @font-face. Als het font na deze timeout nog niet is geladen, wordt het fallback font (een alternatief font style, ook wanneer het lang duurt met downloaden of als het mislukt) weergegeven. Browser zonder timeout, verbergen de fallback tekst en de gebruiker ziet vervolgens niets (Sanne Veroude, 2015).
+
 - Responsive
