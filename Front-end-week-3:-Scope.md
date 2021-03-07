@@ -44,7 +44,8 @@ Als een variabele in een functie zonder het trefwoord “var” gedeclareerd is,
 
     modifyUserName();
     showUserName(); // Steve 
-
+```
+```javascript
 // bron (w3school,2021)
 myFunction();
 
