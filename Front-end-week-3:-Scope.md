@@ -20,7 +20,41 @@ function logName() {
 
 logName(); // output 'Thuan-Hoa'
 ```
+**Automatically Global**
+Als een variabele in een functie zonder het trefwoord “var” gedeclareerd is, wordt het ook een global variabele (TutorialsTeacher, 2020).
 
+```javascript
+var userName = "Bill";
+
+ function createUserName() {
+//De variabele userName wordt hier zonder het trefwoord "var" gedeclareerd
+        userName = "Bill";
+    }
+
+    function modifyUserName() {
+        if(userName)
+            userName = "Steve";
+    };
+
+    function showUserName() {
+        alert(userName);  
+    }
+    
+    createUserName();
+    showUserName(); // Bill 
+
+    modifyUserName();
+    showUserName(); // Steve 
+
+// bron (w3school,2021)
+myFunction();
+
+// code here can use carName 
+
+function myFunction() {
+  carName = "Volvo";
+}
+```
 * **Local Scope** (Variabelen die binnen een functie zijn gedefinieerd) <br>
 Local variabelen hebben een functie scope: ze zijn alleen toegankelijk vanuit de functie en niet buiten de functie. 
 
@@ -56,3 +90,6 @@ https://scotch.io/tutorials/understanding-scope-in-javascript
 
 w3schools (2021). JavaScript Scope. Geraadpleegd van,
 https://www.w3schools.com/js/js_scope.asp 
+
+TutorialsTeacher (2020). Scope in JavaScript. Geraadpleegd van,
+https://www.tutorialsteacher.com/javascript/scope-in-javascript 
