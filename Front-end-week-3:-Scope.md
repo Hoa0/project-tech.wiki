@@ -1,0 +1,52 @@
+# Scope <br>
+Scope gaat over toegankelijkheid van variabelen, functies en objecten van een bepaalde stukje code tijdens runtime. Elke functie die wordt aangeroepen, creëert een nieuw scope. In JavaScript heb je twee soorten scopes: 
+
+* **Global Scope** (variabelen die buiten een functie zijn gedefinieerd)
+```javascript
+// Scope is standaard globaal
+var name = 'Thuan-Hoa';
+```
+
+Variabelen binnen het globale scope kunnen worden aangeroepen en gewijzigd worden in elk ander scope.
+```javascript
+var name = 'Thuan-Hoa';
+
+console.log(name); // output 'Thuan-Hoa'
+
+function logName() {
+// variabele 'name' is toegankelijk in deze functie
+    console.log(name); 
+}
+
+logName(); // output 'Thuan-Hoa'
+```
+
+* **Local Scope** (Variabelen die binnen een functie zijn gedefinieerd) <br>
+Local variabelen hebben een functie scope: ze zijn alleen toegankelijk vanuit de functie en niet buiten de functie. 
+
+```javascript
+//bron (Hammad Agmed, 2017)
+// Global Scope
+function someFunction() {
+    // Local Scope #1
+    function someOtherFunction() {
+        // Local Scope #2
+    }
+}
+
+// Global Scope
+function anotherFunction() {
+    // Local Scope #3
+}
+// Global Scope
+
+//bron (W3schools, 2021)
+// code hier kan geen gebruik maken van de variabele "carName"
+
+function myFunction() {
+  var carName = "Volvo";
+
+  // Variabele "carName" kan hier worden gebruik
+
+}
+```
