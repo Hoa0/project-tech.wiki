@@ -1,10 +1,10 @@
 # Context 
 Context wordt gebruikt om te verwijzen naar een waarde in een bepaald deel van een code, dit wordt gedaan met het trefwoord `this`. Met behulp van de functiemethoden is het mogelijk om de context te kunnen wijzigen (Hammad Agmed, 2017).
 
-In Javascript wordt context over het algemeen op dezelfde manier gebruikt als in natuurlijke taal. Bijvoorbeeld we schrijven: “mijn moeder werd blauw, dit is heel zorgwekkend” i.p.v. “Mijn moeder werd blauw. Mijn moeder die blauw wordt, is erg zorgwekkend”. Als we de context hiervan kennen, kunnen we begrijpen wat ons zo veel zorgen maakt. `this`, het verwijst naar objecten, variabelen en we gebruiken het in context (Michal Witkowski, 2017).
+In Javascript wordt context over het algemeen op dezelfde manier gebruikt als in natuurlijke taal. Bijvoorbeeld we schrijven: “mijn moeder werd blauw, dit is heel zorgwekkend” i.p.v. “Mijn moeder werd blauw, is erg zorgwekkend”. Als we de context hiervan kennen, kunnen we begrijpen wat ons zo veel zorgen maakt. `this`, het verwijst naar objecten, variabelen en we gebruiken het in context (Michal Witkowski, 2017).
 
 ## Global context
-Het gebeurt vaak dat ontwikkelaars trefwoord `this` zonder context gebruiken, waardoor de browser zijn best doet om te begrijpen waar `this` in global verwijst.
+Het gebeurt vaak dat ontwikkelaars het trefwoord `this` zonder context gebruiken, waardoor de browser zijn best doet om te begrijpen waar `this` naar global verwijst.
 Hier een voorbeeld, window:
 
 ```JavaScript
@@ -18,9 +18,9 @@ console.log(window.a);
 Buiten elke functie in een globale executie context verwijst `this` naar de globale context (window-object).
 
 ## Function context
-Een functie context kan gezien worden al een zin context, voorbeeld “mijn moeder werd blauw, dit is erg zorgwekkend.” Dit kunnen we ook in verschillende zinnen gaan gebruiken. Voorbeeld: “Er komt een orkaan aan, dit is erg zorgwekkend.” Dit komt op hetzelfde neer, maar dan in een andere context en totaal een andere betekenis
+Een functie context kan gezien worden als een zin context, voorbeeld “mijn moeder werd blauw, dit is erg zorgwekkend.” Dit kunnen we ook in verschillende zinnen gaan gebruiken. Voorbeeld: “Er komt een orkaan aan, dit is erg zorgwekkend.” Dit komt op hetzelfde neer, maar dan in een andere context en de betekenis is totaal anders.
 
-Context in JavaScript is gerelateerd aan objecten. Het verwijst naar het object binnen de functie die wordt uitgevoerd. dit verwijst naar het object waarin de functie wordt uitgevoerd (Michal Witkowski, 2017).
+Context in JavaScript is gerelateerd aan objecten. Het verwijst naar het object binnen de functie die wordt uitgevoerd. `this` verwijst naar het object waarin de functie wordt uitgevoerd (Michal Witkowski, 2017).
 
 ```JavaScript
 // voorbeeld # 1
@@ -92,7 +92,7 @@ console.log(x_obj.y_obj.method() === x_obj)
 // => False - Functie wordt aangeroepen als een methode van het object y_obj, dus dit is de context.
 ```
 
-Bij een strict mode zijn regels anders. De context blijft zoals het was ingesteld. In het voorbeeld zie je dat het niet gedefinieerd is, het is “undefined.”
+Bij een strict mode zijn regels anders. De context blijft zoals het was gedefinieerd. In het voorbeeld zie je dat het niet gedefinieerd is, het is “undefined.”
 
 ```JavaScript
 // voorbeeld # 4
