@@ -4,7 +4,7 @@ Context wordt gebruikt om te verwijzen naar een waarde in een bepaald deel van e
 In Javascript wordt context over het algemeen op dezelfde manier gebruikt als in natuurlijke taal. Bijvoorbeeld we schrijven: “mijn moeder werd blauw, dit is heel zorgwekkend” i.p.v. “Mijn moeder werd blauw, is erg zorgwekkend”. Als we de context hiervan kennen, kunnen we begrijpen wat ons zo veel zorgen maakt. `this`, het verwijst naar objecten, variabelen en we gebruiken het in context (Michal Witkowski, 2017).
 
 ## Global context
-Het gebeurt vaak dat ontwikkelaars het trefwoord `this` zonder context gebruiken, waardoor de browser zijn best doet om te begrijpen waar `this` naar global verwijst.
+Het gebeurt vaak dat ontwikkelaars het trefwoord `this` zonder context gebruiken, waardoor de browser zijn best doet om te begrijpen waar `this` in global verwijst.
 Hier een voorbeeld, window:
 
 ```JavaScript
