@@ -9,6 +9,7 @@
 **Back-end**
 
 **Front-end**
+* [Closures](https://github.com/Hoa0/project-tech/wiki/Front-end-week-4:-closures)
 * [Context](https://github.com/Hoa0/project-tech/wiki/Front-end-week-3:-Context)
 * [Hoisting](https://github.com/Hoa0/project-tech/wiki/Front-end-week-4:-hoisting)
 * [Scope](https://github.com/Hoa0/project-tech/wiki/Front-end-week-3:-Scope)
