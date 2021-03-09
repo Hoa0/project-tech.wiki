@@ -10,5 +10,6 @@
 
 **Front-end**
 * [Context](https://github.com/Hoa0/project-tech/wiki/Front-end-week-3:-Context)
+* [Hoisting](https://github.com/Hoa0/project-tech/wiki/Front-end-week-4:-hoisting)
 * [Scope](https://github.com/Hoa0/project-tech/wiki/Front-end-week-3:-Scope)
 * [Progressive Enhancement Findings](https://github.com/Hoa0/project-tech/wiki/Week-1:-Progressive-Enhancement-Findings)
