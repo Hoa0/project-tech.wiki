@@ -1,5 +1,6 @@
 **Project-Tech**
 * [Git & Github](https://github.com/Hoa0/project-tech/wiki/Git-&-Github#werken-met-git--github)
+* [Text Editors](https://github.com/Hoa0/project-tech/wiki/Text-editors-onderzoek)
 * [Job stories](https://github.com/Hoa0/project-tech/wiki/Job-stories)
 * [Requirements list](https://github.com/Hoa0/project-tech/wiki/Requirements-list)
 * [WireFrames](https://github.com/Hoa0/project-tech/wiki/WireFrames)
