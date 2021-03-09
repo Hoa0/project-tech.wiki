@@ -1,5 +1,5 @@
 # Closures
-Binnen in JavaScript heb je een feature “closure”, waarbij een intern functie toegang heeft tot de variabelen van de buitenste functie. 
+Binnen in JavaScript heb je een feature “closure”, waarbij een intern functie toegang heeft tot de variabelen van de buitenste functie. Functie worden omsloten door `{}`.
 
 Closures heeft drie soorten scope skeletten:
 * Het heeft toegang tot zijn eigen scope – variabelen zijn gedefinieerd tussen de accolades `{ }`
