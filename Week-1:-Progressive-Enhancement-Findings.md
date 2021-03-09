@@ -1,5 +1,5 @@
 # Progressive Enhancement (PE) 
-is een strategie voor webdesign met de nadruk op de inhoudt waaruit de website gebouwd is. Door het toepassen van dit principe ga je in de verschillende lagen (technische kant, HTML, CSS, JS) verbeteringen aanbrengen, die ervoor zorgt voor betere toegankelijkheid van website, instabiele internetverbinding of browser. Maar ook betere versie aanbieden aan mensen die een geavanceerdere browser of grotere bandbreedte hebben. (wikipedia,2021; Praveen Dubey, 2018)
+PE is een strategie voor webdesign met de nadruk op de inhoudt waaruit de website gebouwd is. Door het toepassen van dit principe ga je in de verschillende lagen (technische kant, HTML, CSS, JS) verbeteringen aanbrengen, die ervoor zorgt voor betere toegankelijkheid van website, instabiele internetverbinding of browser. Maar ook betere versie aanbieden aan mensen die een geavanceerdere browser of grotere bandbreedte hebben. (wikipedia,2021; Praveen Dubey, 2018)
 
 ## PE-strategie bestaat uit:
 - De basisinhoud moet toegankelijk zijn voor alle webbrowsers.
