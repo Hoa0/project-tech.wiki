@@ -27,7 +27,7 @@ Op het platform van stackshare is er een topic gehouden over deze tekst editors:
 
 Voor dit project ga ik vaak gebruik maken van de terminal, daarom heb ik gekozen voor de tekst editor: VSCode. Omdat de terminal standaard in VSCode wordt aangeboden en bij de andere editors moet er een package geïnstalleerd worden. 
 
-Bronnen
+## Bronnen
 Wikipedia (2021, 13 januari). Atom. Geraadpleegd van, https://nl.wikipedia.org/wiki/Atom_(software) 
 
 Stackoverflow (2017, 25 maart). Geraadpleegd van,
