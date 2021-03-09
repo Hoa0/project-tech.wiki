@@ -52,7 +52,7 @@ var hoist = 'The variable has been hoisted.';
 Wanneer je variabelen met `let` of `const` gaat definiëren, moet dit op het alle hoogste niveau gedaan worden van een codeblok. 
 
 **Voorbeeld 1: let** <br>
-Als de variabele `let` niet op het hoogste niveau staat, komt er als output “RederenceError” uit. Omdat de variabele `let` niet boven aan staat gedefinieerd en de waarde dat toegewezen is, staat boven aan (dit zou juist anders om moeten). 
+Als de variabele `let` niet op het hoogste niveau staat, komt er als output “RederenceError” uit. Omdat de variabele `let` niet boven aan staat gedefinieerd en de waarde dat toegewezen is, staat boven aan (dit zou juist anders om moeten). <br> (wikipedia, 2021)
 
 ```JavaScript
 carName = "Volvo";
@@ -67,7 +67,11 @@ Als de variabele `const` niet op het hoogste niveau staat, zal er een syntax err
 carName = "Volvo";
 const carName;
 ```
-(wikipedia, 2021)
+
+## Conclusie:
+Het is belangrijk voor developers om te weten wat hoisted in javascript inhoudt. Wanneer dit niet het geval is, zal je als ontwikkelaar veel fouten maken tijdens coderen/ bugs tegenkomen. Om dit te voorkomen, zal je alle variabelen op het hoogste niveau moeten definiëren (var, let, const). 
+
+
 
 ## Bronnen
 Mabishi Wakio (2020, 21 september). Understanding Hoisting in JavaScript. Geraadpleegd van, https://www.digitalocean.com/community/tutorials/understanding-hoisting-in-javascript
