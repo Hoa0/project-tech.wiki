@@ -3,8 +3,8 @@ Binnen in JavaScript heb je een feature “closure”, waarbij een intern functi
 
 Closures heeft drie soorten scope skeletten:
 * Het heeft toegang tot zijn eigen scope – variabelen zijn gedefinieerd tussen de accolades `{ }`
-* Heeft toegang to de variabele van de buitenste functie. 
-* Heeft toegang to de globale variabelen.
+* Heeft toegang tot de variabele van de buitenste functie. 
+* Heeft toegang tot de globale variabelen.
 
 **Voorbeeld 1: closure** <br>
 In dit voorbeeld zijn twee functie weergegeven.
