@@ -4,7 +4,7 @@
 * [Job stories](https://github.com/Hoa0/project-tech/wiki/Job-stories)
 * [Requirements list](https://github.com/Hoa0/project-tech/wiki/Requirements-list)
 * [WireFrames](https://github.com/Hoa0/project-tech/wiki/WireFrames)
-* [Matching App Feature](https://github.com/Hoa0/project-tech/wiki/Gekozen-feature)
+* [Concept & ideeën](https://github.com/Hoa0/project-tech/wiki/Gekozen-feature)
 
 **Back-end**
 * [Template engines](https://github.com/Hoa0/project-tech/wiki/Template-engines-onderzoek)
