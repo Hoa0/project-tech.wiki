@@ -17,3 +17,23 @@ npx stylelint static/css/style.css
 ```
 
 Hieronder een voorbeeld van mijn output bij het toepassen van stylelint. Eventuele fouten worden weergegeven per regels in de terminal. 
+
+**Stylelint configuratie**<br>
+Hieronder de configuratie file van de stylelint die ik heb toegepast. Ik heb bijvoorbeeld bij regel 13 aangegeven dat ik maximaal maar 2 witregels mag hebben in mijn CSS-document. 
+
+## Prettier
+Prettier is een formatter voor js, html, css etc. Deze tool zorgt ervoor dat je code consistent blijven en verwijderd de style die niet van toepassing zijn. Ook voor deze tool is het mogelijk om je eigen configuratie te bepalen.
+- tool wijzigt het hele project op consistenties voor opmaak 
+
+## Bronnen
+
+**Linters:**
+
+ESLint (2021). Geraadpleegd van, https://www.npmjs.com/package/eslint <br>
+The Coding Train (2018, 13 maart). Linting with ESLint. Geraadpleegd van, https://www.youtube.com/watch?v=clzTwZgMlqE <br>
+Stylelint (2021). Geraadpleegd van, https://stylelint.io <br>
+Stylelint (2021). Confguration. Geraadpleegd van, https://stylelint.io/user-guide/configure 
+
+**Formatter:**
+
+Prettier (2021). Geraadpleegd van, https://prettier.io/docs/en/install.html 
