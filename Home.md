@@ -1,4 +1,4 @@
-# Blok: TECH
+
 <p align="center">
 Welkom op mijn wiki voor de matching app: Master sushi-chef
 <p>
