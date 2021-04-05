@@ -1,12 +1,15 @@
 **Project-Tech**
 * [Git & Github](https://github.com/Hoa0/project-tech/wiki/Git-&-Github#werken-met-git--github)
-* [Text Editors](https://github.com/Hoa0/project-tech/wiki/Text-editors-onderzoek)
 * [Job stories](https://github.com/Hoa0/project-tech/wiki/Job-stories)
 * [Requirements list](https://github.com/Hoa0/project-tech/wiki/Requirements-list)
 * [WireFrames](https://github.com/Hoa0/project-tech/wiki/WireFrames)
 * [Concept & ideeën](https://github.com/Hoa0/project-tech/wiki/Concept-&-ideeën)
 
-**Back-end**
+**Configuration**
+* [Text Editors](https://github.com/Hoa0/project-tech/wiki/Text-editors-onderzoek)
+* [Linters](https://github.com/Hoa0/project-tech/wiki/onderzoek-linters-en-formatter)
+
+**Server-side**
 * [Template engines](https://github.com/Hoa0/project-tech/wiki/Template-engines-onderzoek)
 
 **Front-end**
