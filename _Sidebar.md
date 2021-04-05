@@ -8,6 +8,7 @@
 **Configuration**
 * [Text Editors](https://github.com/Hoa0/project-tech/wiki/Text-editors-onderzoek)
 * [Linters](https://github.com/Hoa0/project-tech/wiki/onderzoek-linters-en-formatter)
+* [Coding standards](https://github.com/Hoa0/project-tech/wiki/Code-standards)
 
 **Server-side**
 * [Template engines](https://github.com/Hoa0/project-tech/wiki/Template-engines-onderzoek)
