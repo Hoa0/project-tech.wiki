@@ -4,3 +4,6 @@
 3. Wanneer ik meerdere interessante profielen heb gevonden in de app, wil ik die met elkaar kunnen vergelijken, zodat ik alleen de beste sushi profiel kan kiezen.
 4. Wanneer ik opzoek ben naar een geschikte persoon, wil ik mijn voorkeuren kunnen opgeven, zodat ik snel potentiële chef-koks kan vinden die aansluiten naar mijn interesses.
 5. Wanneer ik de app gebruik, wil ik een aantal potentiele sushi’s profielen kunnen zien, zodat ik nieuwe contacten kan vinden.
+
+**Gekozen job store**
+>Wanneer ik opzoek ben naar een geschikte persoon, wil ik mijn voorkeuren kunnen opgeven, zodat ik snel potentiële chef-koks kan vinden die aansluiten naar mijn interesses.
