@@ -1,9 +1,36 @@
-# Job stories
-1. Wanneer ik voor het eerst aanmeld op de app, wil ik weten wat voor gegevens ik moet invullen, zodat ik weet wat voor een app het is en hoe mijn profiel wordt getoond.
-2. Wanneer ik interesse bij een profiel, wil ik deze kunnen opslaan als favoriet, zodat ik het op een ander moment terug kan zien.
-3. Wanneer ik meerdere interessante profielen heb gevonden in de app, wil ik die met elkaar kunnen vergelijken, zodat ik alleen de beste sushi profiel kan kiezen.
-4. Wanneer ik opzoek ben naar een geschikte persoon, wil ik mijn voorkeuren kunnen opgeven, zodat ik snel potentiële chef-koks kan vinden die aansluiten naar mijn interesses.
-5. Wanneer ik de app gebruik, wil ik een aantal potentiele sushi’s profielen kunnen zien, zodat ik nieuwe contacten kan vinden.
+## Job stories & Requirements
+**Job Storie 1:**<br>
+Wanneer ik voor het eerst aanmeld op de app, wil ik weten wat voor gegevens ik moet invullen, zodat ik weet wat voor een app het is en hoe mijn profiel wordt getoond.<br>
+
+**Requirements 1:** <br>
+* Gebruikers kunnen profielen inzien.<br>
+* Gebruiker kan registreren<br>
+* Gebruiker kan inloggen
+
+**Job Storie 2:**<br>
+Wanneer ik interesse bij een profiel, wil ik deze kunnen opslaan als favoriet, zodat ik het op een ander moment terug kan zien.<br>
+
+**Requirements 2:** <br>
+* Gebruikers kunnen contacten opslaan en dit terugvinden in hun favorietenlijst.
+
+**Job Storie 3:**<br>
+Wanneer ik meerdere interessante profielen heb gevonden in de app, wil ik die met elkaar kunnen vergelijken, zodat ik alleen de beste sushi profiel kan kiezen.
+
+**Requirements 3:** <br>
+* Gebruikers kunnen meerdere favorietenlijst aanmaken en het wijzingen ervan. <br>
+
+**Job Storie 4:**<br>
+Wanneer ik opzoek ben naar een geschikte persoon, wil ik mijn voorkeuren kunnen opgeven, zodat ik snel potentiële chef-koks kan vinden die aansluiten naar mijn interesses.<br>
+
+**Requirements 4:** <br>
+* Gebruikers kunnen hun voorkeuren opgeven waar zij opzoek naar zijn (leeftijd, man of vrouw, sushi gerecht).
+* Vooraf interesse opgeven
+
+**Job Storie 5:**<br>
+Wanneer ik de app gebruik, wil ik een aantal potentiele sushi’s profielen kunnen zien, zodat ik nieuwe contacten kan vinden.<br>
+
+**Requirements 5:** <br>
+* Gebruikers kunnen een notificatie melding ontvangen, voor updates.
 
 **Gekozen job store**
 >Wanneer ik opzoek ben naar een geschikte persoon, wil ik mijn voorkeuren kunnen opgeven, zodat ik snel potentiële chef-koks kan vinden die aansluiten naar mijn interesses.
