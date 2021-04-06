@@ -34,3 +34,6 @@ Wanneer ik de app gebruik, wil ik een aantal potentiele sushi’s profielen kunn
 
 **Gekozen job store**
 >Wanneer ik opzoek ben naar een geschikte persoon, wil ik mijn voorkeuren kunnen opgeven, zodat ik snel potentiële chef-koks kan vinden die aansluiten naar mijn interesses.
+
+**Gekozen requirement**
+>Gebruikers kunnen hun voorkeuren opgeven waar zij opzoek naar zijn (leeftijd, man of vrouw, sushi gerecht). Met de filter feature kunnen gebruikers hun voorkeuren opgeven waarvoor zij naar opzoek zijn. Dit kan op leeftijd, man of vrouw en op sushi gerechten. Op die manier kan er snel een match gevonden worden.
