@@ -18,9 +18,10 @@ npx stylelint static/css/style.css
 ```
 
 Hieronder een voorbeeld van mijn output bij het toepassen van stylelint. Eventuele fouten worden weergegeven per regels in de terminal. 
-
+<img src="https://github.com/Hoa0/project-tech/blob/main/static/images/wikiImage/output-stylelint.png" width="400"> <br>
 **Stylelint configuratie**<br>
-Hieronder de configuratie file van de stylelint die ik heb toegepast. Ik heb bijvoorbeeld bij regel 13 aangegeven dat ik maximaal maar 2 witregels mag hebben in mijn CSS-document. 
+Hieronder de configuratie file van de stylelint die ik heb toegepast. Ik heb bijvoorbeeld bij regel 13 aangegeven dat ik maximaal maar 2 witregels mag hebben in mijn CSS-document. <br>
+<img src="https://github.com/Hoa0/project-tech/blob/main/static/images/wikiImage/conf-stylelint.png" width="400">
 
 ## JSHint
 JSHint is een flexibele tool waarbij er gemakkelijke aanpassen gedaan kan worden in elke omgeving waar jij je code wilt uitvoeren. Het is een tool die fouten of mogelijke problemen in javascript code vindt. Dit kan typ fouten zijn of taalproblemen zijn. Veel bedrijven maken gebruik van deze linter zoals, Mozilla, wikipedia, facebook, twitter etc. Voor het gebruiken van deze linter moet je altijd combineren met unit en functionele tests en met code review.
