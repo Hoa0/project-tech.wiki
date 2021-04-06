@@ -1,6 +1,5 @@
 **Concept**
-* [Job stories](https://github.com/Hoa0/project-tech/wiki/Job-stories)
-* [Requirements list](https://github.com/Hoa0/project-tech/wiki/Requirements-list)
+* [Job stories & Requirements](https://github.com/Hoa0/project-tech/wiki/Job-stories)
 * [WireFrames](https://github.com/Hoa0/project-tech/wiki/WireFrames)
 * [Concept & ideeën](https://github.com/Hoa0/project-tech/wiki/Concept-&-ideeën)
 
