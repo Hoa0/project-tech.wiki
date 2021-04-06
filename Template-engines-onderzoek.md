@@ -13,6 +13,19 @@ Voordelen:
 Nadelen:
 - Veel dependency zijn niet meer up-to-date.
 
+**Voorbeeld PUG syntax:**
+```template engine pug in html
+doctype html
+html(lang='en')
+ head
+   title Hello, World!
+ body
+   h1 Hello, World!
+   div.remark
+     p Pug rocks!
+
+//bron: https://www.sitepoint.com/a-beginners-guide-to-pug/
+```
 Bronnen: (Tutorialspoint, 2021), (Tmont, 2021), (James Hibbard, 2019).
 
 ## EJS 
@@ -26,6 +39,11 @@ Voordelen
 - sub template includes
 - Ejs ondersteund JavaScript en browser, filter optie etc,
 
+Voorbeeld EJS syntax:
+``` template engine EJS
+<h3><%= titleSearch %></h3>
+ <%- include('layout/resultChef'); -%>
+```
 Bronnen: (EJS, 2021), (Mde, 2010).
 
 ## Handlebars
@@ -36,6 +54,10 @@ Voordelen (NPM, 2021, 5 februari).:
 - Mogelijkheid om eenvoudig templates en delen voor te compileren voor gebruik op de client, waardoor het delen en hergebruik van sjablonen mogelijk wordt.
 - Mogelijkheid om een andere Handlebars-module / implementatie te gebruiken dan het Handlebars npm-pakket.
 
+Voorbeeld handlebars syntax:
+```template engine handlebars
+Hi, my name is:{{this.name}}.
+```
 Bronnen: (Handlebars , 2020), (Janith Kasun, 2021),( NPM, 2021).
 
 ## Template engine voorkeur: EJS
