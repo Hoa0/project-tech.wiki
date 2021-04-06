@@ -1,3 +1,4 @@
+> Code standards die ik gebruikt hebt tijdens dit project
 ## HTML5
 * nette html code
 * leerbaar zijn voor screenreaders
