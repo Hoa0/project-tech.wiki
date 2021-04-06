@@ -39,7 +39,7 @@ Voordelen
 - sub template includes
 - Ejs ondersteund JavaScript en browser, filter optie etc,
 
-Voorbeeld EJS syntax:
+**Voorbeeld EJS syntax:**
 ``` template engine EJS
 <h3><%= titleSearch %></h3>
  <%- include('layout/resultChef'); -%>
@@ -54,7 +54,7 @@ Voordelen (NPM, 2021, 5 februari).:
 - Mogelijkheid om eenvoudig templates en delen voor te compileren voor gebruik op de client, waardoor het delen en hergebruik van sjablonen mogelijk wordt.
 - Mogelijkheid om een andere Handlebars-module / implementatie te gebruiken dan het Handlebars npm-pakket.
 
-Voorbeeld handlebars syntax:
+**Voorbeeld handlebars syntax:**
 ```template engine handlebars
 Hi, my name is:{{this.name}}.
 ```
