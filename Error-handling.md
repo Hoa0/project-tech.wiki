@@ -59,6 +59,63 @@ Dit zijn problemen die voorkomen in het programma. Bij het aanpassen van je code
 - laad sneller de pagina, doordat er meerdere taken uitgevoerd kan worden
 - try/ catch wordt vaak gebruikt
 
+<img src="https://github.com/Hoa0/project-tech/blob/main/static/images/wikiImage/aysSyn.png" width="600">
+
+## Error handling function aanmaken
+Als eerst zet je een mappen structuur op, door een mapje "handlingError" met daarin een error.js bestand.
+<img src="https://github.com/Hoa0/project-tech/blob/main/static/images/wikiImage/errormapje.png" width="400">
+
+**Error.js file**
+Hierin worden constructies functies aangemaakt waarin je de error melding wil meegeven aan de gebruiker.
+``` javascript
+// error constructor wordt aangemaakt 
+class ErrorHandler extends Error {
+    constructor(statusCode, message) {
+      super();
+      this.statusCode = statusCode;
+      this.message = message;
+    }
+  }
+
+  //functie waarin een error wordt meegenomen
+  // gebruiker krijg dit te zien
+  const handleError = (err, res) => {
+    const { statusCode, message } = err;
+    res.status(statusCode).json({
+      status: "error, sorry its not working",
+      statusCode,
+      message
+    });
+  };
+
+  //module bijwerken
+  module.exports = {
+    ErrorHandler,
+    handleError
+  };
+
+  //bron: https://dev.to/nedsoft/central-error-handling-in-express-3aej
+```
+
+**Error handling aanroepen**<br>
+In de server.js ga je de functie aanroepen en definiëren.
+``` javascript
+// Het aanroepen van de error mapje, verwijst naar de pad
+const {  handleError, ErrorHandler } = require('./handlingError/error');
+
+// error handling testen
+app.get('/error', (req, res) => {
+  throw new ErrorHandler(500, 'Internal server error');
+});
+
+app.use((err, req, res, next) => {
+  handleError(err, res);
+});
+```
+**localhost:3000/error**<br>
+uitkomst 
+<img src="https://github.com/Hoa0/project-tech/blob/main/static/images/wikiImage/uitkomstError.png" width="600">
+
 ## Bronnen
 Marketingtracer (2021). Javascript uitstellen. Geraadpleegd van, 
 https://www.marketingtracer.com/nl/seo/verbeter-website-snelheid-defer-javascript 
